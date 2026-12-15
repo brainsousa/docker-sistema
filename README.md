@@ -1,4 +1,3 @@
-
 # Meu sistema com Docker
 
 ## Sobre o projeto
